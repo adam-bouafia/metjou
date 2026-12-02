@@ -1,5 +1,7 @@
 # MetJou
 
+**Read online:** [adam-bouafia.github.io/metjou](https://adam-bouafia.github.io/metjou/)
+
 MetJou ("met jou", Dutch for "with you") is a personal safety app for Android, built with Flutter. One press or a shake sends an SMS with your location to up to three people you trust. Around that it has tools for getting home safely, for getting out of a bad situation and for keeping evidence.
 
 There is no account and no server. Everything you enter stays on the phone.
